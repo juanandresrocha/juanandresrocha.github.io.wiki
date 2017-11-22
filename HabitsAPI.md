@@ -4,7 +4,8 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
 ## Post Services:
 '/habit/{userID}/new' --> Para crear un nuevo hábito
 > Parámetros
-    userID: [alphanumeric]
+    
+     userID: [alphanumeric]
 
 > Body:
 
