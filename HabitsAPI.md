@@ -14,59 +14,60 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     difficulty: [alphanumeric]
 
 '/habit/update/{userID}/{id}' --> Para actualizar un hábito
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
     id: [alphanumeric]
+
+> Body:
+
     name: [alphanumeric]
     difficulty: [alphanumeric]
-    score: [int]
-    range: [alphanumeric]
 
 '/habit/markAsBad/{userID}/{id}' --> Para marcar el hábito de un usuario como Malo (O que no se cumplió)
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
     id: [alphanumeric]
 
 
 '/habit/markAsGood/{userID}/{id}' --> Para marcar el hábito de un usuario como Bueno (O que sí se cumplió)
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
     id: [alphanumeric]
 
 ## Get Services:
 '/habits/{userID}' --> Para obtener todos los hábitos de un usuario
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
 
 '/habit/{userID}/{id}' --> Para un hábito en específico de un usuario
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
     id: [alphanumeric]
 
 ## Delete Services:
 '/habit/delete/{userID}/{id}' --> Borra el hábito de un usuario
-> Body:
+> Parámetros:
 
     userID: [alphanumeric]
     id: [alphanumeric]
 
 ## Admin Get Services:
 '/admin/habits/perRange' --> Extrae el número de apariciones por cada rango en los hábitos de los usuarios
-> Body:
+> Parámetros:
 
     ninguno
 
 '/admin/habits/getWorst' --> Devuelve el hábito con menos score en toda la base de datos
-> Body:
+> Parámetros:
 
     ninguno
 
 /admin/habits/getHighest --> Devuelve el hábito con mayor score en toda la base de datos
-> Body:
+> Parámetros:
 
     ninguno
