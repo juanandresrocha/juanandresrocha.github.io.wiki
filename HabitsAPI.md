@@ -19,6 +19,19 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     score: [int]
     range: [alphanumeric]
 
+'/habit/markAsBad/{userID}/{id}' --> Para marcar el hábito de un usuario como Malo (O que no se cumplió)
+> Body:
+
+    userID: [alphanumeric]
+    id: [alphanumeric]
+
+
+'/habit/markAsGood/{userID}/{id}' --> Para marcar el hábito de un usuario como Bueno (O que sí se cumplió)
+> Body:
+
+    userID: [alphanumeric]
+    id: [alphanumeric]
+
 ## Get Services:
 '/habits/{userID}' --> Para obtener todos los hábitos de un usuario
 > Body:
