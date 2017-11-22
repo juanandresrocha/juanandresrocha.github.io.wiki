@@ -9,5 +9,23 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     name: [alphanumeric]
     difficulty: [alphanumeric]
 
+## Post Services:
+'/habit/update/{userID}/{id}' --> Para actualizar un hábito
+> Parámetros:
+
+    userID: [alphanumeric]
+    id: [alphanumeric]
+    name: [alphanumeric]
+    difficulty: [alphanumeric]
+    score: [int]
+    range: [alphanumeric]
+
+## Get Services:
+'/habits/{userID}' --> Para obtener todos los hábitos de un usuario
+> Parámetros:
+
+    userID: [alphanumeric]
+
+
 
 
