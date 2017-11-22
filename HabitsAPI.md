@@ -31,6 +31,13 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     userID: [alphanumeric]
     id: [alphanumeric]
 
+## Delete Services:
+'/habit/delete/{userID}/{id}' --> Borra el hábito de un usuario
+> Parámetros:
+
+    userID: [alphanumeric]
+    id: [alphanumeric]
+
 ## Admin Get Services:
 '/admin/habits/perRange' --> Extrae el número de apariciones por cada rango en los hábitos de los usuarios
 > Parámetros:
