@@ -9,7 +9,6 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     name: [alphanumeric]
     difficulty: [alphanumeric]
 
-## Post Services:
 '/habit/update/{userID}/{id}' --> Para actualizar un hábito
 > Parámetros:
 
@@ -32,3 +31,18 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
     userID: [alphanumeric]
     id: [alphanumeric]
 
+## Admin Get Services:
+'/admin/habits/perRange' --> Extrae el número de apariciones por cada rango en los hábitos de los usuarios
+> Parámetros:
+
+    ninguno
+
+'/admin/habits/getWorst' --> Devuelve el hábito con menos score en toda la base de datos
+> Parámetros:
+
+    ninguno
+
+/admin/habits/getHighest --> Devuelve el hábito con mayor score en toda la base de datos
+> Parámetros:
+
+    ninguno
