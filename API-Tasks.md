@@ -50,3 +50,5 @@ Para manejar toda la información referente a las Tasks se realizaran llamadas a
 > Parametros:
 
     uid: [alphanumeric]
+
+'/admin': obtener los contadores de task
