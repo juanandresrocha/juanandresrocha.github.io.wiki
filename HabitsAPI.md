@@ -26,6 +26,9 @@ La forma en cómo se ingresan y se acceden a los datos de los hábitos es a trav
 
     userID: [alphanumeric]
 
+'/habit/{userID}/{id}' --> Para un hábito en específico de un usuario
+> Parámetros:
 
-
+    userID: [alphanumeric]
+    id: [alphanumeric]
 
